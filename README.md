@@ -41,7 +41,7 @@ Predicting **demand not served (DNS)** and **cascading line trips** in power gri
 git clone https://github.com/<your-username>/cascadegnn.git
 cd cascadegnn
 
-python3.11 -m venv .venv
+python3.12 -m venv .venv   # Python 3.11 or 3.12 recommended (PyTorch/PyG wheels)
 source .venv/bin/activate
 pip install -e ".[dev]"
 ```
