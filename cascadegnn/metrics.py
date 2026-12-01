@@ -8,8 +8,14 @@ system: was any demand lost, and were the rare large blackouts flagged?
 from __future__ import annotations
 
 import numpy as np
-from sklearn.metrics import (average_precision_score, balanced_accuracy_score, mean_absolute_error,
-                             precision_score, r2_score, recall_score)
+from sklearn.metrics import (
+    average_precision_score,
+    balanced_accuracy_score,
+    mean_absolute_error,
+    precision_score,
+    r2_score,
+    recall_score,
+)
 
 
 def regression_report(y: np.ndarray, p: np.ndarray, pos_threshold: float, severe_threshold: float,

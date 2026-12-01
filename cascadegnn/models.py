@@ -11,9 +11,16 @@ Every model selects its input columns from the stored feature matrices (see
 from __future__ import annotations
 
 import torch
-import torch.nn as nn
-from torch_geometric.nn import (GATConv, GCNConv, GINEConv, TransformerConv,
-                                global_add_pool, global_max_pool, global_mean_pool)
+from torch import nn
+from torch_geometric.nn import (
+    GATConv,
+    GCNConv,
+    GINEConv,
+    TransformerConv,
+    global_add_pool,
+    global_max_pool,
+    global_mean_pool,
+)
 
 READOUTS = {
     "max": [global_max_pool],

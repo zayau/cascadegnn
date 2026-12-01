@@ -38,7 +38,7 @@ class Case:
 
 def _matrix(text: str, name: str) -> np.ndarray:
     """Parse the numeric block ``mpc.<name> = [ ... ];`` of a MATPOWER file, ignoring comments."""
-    block = re.search(rf"mpc\.{name}\s*=\s*\[(.*?)\];", text, re.S)
+    block = re.search(rf"mpc\.{name}\s*=\s*\[(.*?)\];", text, re.DOTALL)
     if block is None:
         raise ValueError(f"mpc.{name} not found")
     rows = []
