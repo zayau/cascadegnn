@@ -42,6 +42,11 @@ dev = ["pytest>=8.0", "ruff>=0.4"]
 cascadegnn-train = "cascadegnn.train:main"
 cascadegnn-summarise = "cascadegnn.summarise:main"
 
+[project.urls]
+Homepage = "https://github.com/zayau/cascadegnn"
+Repository = "https://github.com/zayau/cascadegnn"
+Issues = "https://github.com/zayau/cascadegnn/issues"
+
 [tool.setuptools.packages.find]
 include = ["cascadegnn*"]
 

@@ -2,6 +2,7 @@
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+<a href="https://github.com/zayau/cascadegnn/actions/workflows/ci.yml"><img src="https://github.com/zayau/cascadegnn/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 
 Predicting **demand not served (DNS)** and **cascading line trips** in power grids under unseen line-outage contingencies on the [PowerGraph](https://arxiv.org/abs/2402.02827) benchmark (IEEE-24, IEEE-39, IEEE-118).
 
@@ -11,23 +12,23 @@ Predicting **demand not served (DNS)** and **cascading line trips** in power gri
 
 ## Key Findings
 
-1. **Benchmark edge features are pre-outage**: PowerGraph removes outaged lines from the graph but leaves *pre-outage* flows on the remaining lines, so standard GNNs never observe how power reroutes after a contingency.
+1. **Benchmark edge features are pre-outage**: PowerGraph removes outaged lines from the graph but leaves _pre-outage_ flows on the remaining lines, so standard GNNs never observe how power reroutes after a contingency.
 2. **Scale-free post-outage DC power flow**: Recovering physical line reactances (and ratings for IEEE-24/39) from [MATPOWER](https://matpower.org/) case files enables exact post-outage PTDF computation (median DC flow $R^2 = 0.9997$ on IEEE-24, $0.9999$ on IEEE-39, $0.988$ on IEEE-118). Scale-free post-outage features (`f_post`, `d_abs`, `log_ratio`, `load_post`, islanding flags, and grid-wide context) lift baseline GNNs from near-zero to strong accuracy on unseen outages.
 3. **Random splits leak outage topologies**: PowerGraph's 85/5/10 random split reuses the same outage sets across up to 500 loading conditions, rewarding outage memorisation. Holding out whole outage sets via **severity-stratified grouped $k$-fold CV** reveals true generalisation.
 4. **Multi-task line-trip supervision (`v2+context`)**: Jointly predicting which lines trip during the cascade alongside DNS improves both blackout severity prediction and line-level risk ranking (AUROC $> 0.99$ on IEEE-24 and IEEE-118) compared with loading-only heuristics.
 
 ## Results Summary (Unseen Outage Sets, 5-Fold Grouped CV)
 
-| Grid | Model | Features | Global $R^2$ | Severe AP | Trip AUROC |
-|---|---|---|---:|---:|---:|
-| **IEEE-24** | GINE | `base` | $-0.003 \pm 0.223$ | $0.236 \pm 0.283$ | — |
-| **IEEE-24** | GINE | `phys` | $0.490 \pm 0.193$ | $0.579 \pm 0.223$ | — |
-| **IEEE-24** | Transformer | `phys` | $0.400 \pm 0.195$ | $0.475 \pm 0.241$ | — |
-| **IEEE-24** | **CascadeGNN (`v2+context`)** | `phys` | **$0.548 \pm 0.123$** | **$0.647 \pm 0.123$** | **$0.995 \pm 0.002$** |
-| **IEEE-39** | Transformer | `base` | $0.429 \pm 0.165$ | $0.331 \pm 0.389$ | — |
-| **IEEE-39** | Transformer | `phys` | **$0.446 \pm 0.270$** | $0.383 \pm 0.460$ | — |
-| **IEEE-39** | **CascadeGNN (`v2+context`)** | `phys` | $0.379 \pm 0.144$ | **$0.382 \pm 0.407$** | **$0.927 \pm 0.062$** |
-| **IEEE-118** | Transformer | `phys` | $0.783 \pm 0.169$ | $0.798 \pm 0.133$ | — |
+| Grid         | Model                         | Features        |                              Global $R^2$ |                                 Severe AP |                     Trip AUROC |
+| ------------ | ----------------------------- | --------------- | ----------------------------------------: | ----------------------------------------: | -----------------------------: |
+| **IEEE-24**  | GINE                          | `base`          |                        $-0.003 \pm 0.223$ |                         $0.236 \pm 0.283$ |                              — |
+| **IEEE-24**  | GINE                          | `phys`          |                         $0.490 \pm 0.193$ |                         $0.579 \pm 0.223$ |                              — |
+| **IEEE-24**  | Transformer                   | `phys`          |                         $0.400 \pm 0.195$ |                         $0.475 \pm 0.241$ |                              — |
+| **IEEE-24**  | **CascadeGNN (`v2+context`)** | `phys`          |                     **$0.548 \pm 0.123$** |                     **$0.647 \pm 0.123$** |          **$0.995 \pm 0.002$** |
+| **IEEE-39**  | Transformer                   | `base`          |                         $0.429 \pm 0.165$ |                         $0.331 \pm 0.389$ |                              — |
+| **IEEE-39**  | Transformer                   | `phys`          |                     **$0.446 \pm 0.270$** |                         $0.383 \pm 0.460$ |                              — |
+| **IEEE-39**  | **CascadeGNN (`v2+context`)** | `phys`          |                         $0.379 \pm 0.144$ |                     **$0.382 \pm 0.407$** |          **$0.927 \pm 0.062$** |
+| **IEEE-118** | Transformer                   | `phys`          |                         $0.783 \pm 0.169$ |                         $0.798 \pm 0.133$ |                              — |
 | **IEEE-118** | **CascadeGNN (`v2+context`)** | `base` / `phys` | **$0.801 \pm 0.094$** / $0.739 \pm 0.194$ | **$0.859 \pm 0.108$** / $0.794 \pm 0.179$ | **$0.999 \pm 0.001$** (`phys`) |
 
 <p align="center">
@@ -38,7 +39,7 @@ Predicting **demand not served (DNS)** and **cascading line trips** in power gri
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/cascadegnn.git
+git clone https://github.com/zayau/cascadegnn.git
 cd cascadegnn
 
 python3.12 -m venv .venv   # Python 3.11 or 3.12 recommended (PyTorch/PyG wheels)
@@ -123,6 +124,6 @@ cascadegnn/
 
 ## Attribution & License
 
-* Code in this repository is released under the [MIT License](LICENSE).
-* **PowerGraph Dataset**: Varbella et al., *PowerGraph: A power grid benchmark dataset for graph neural networks*, NeurIPS 2024 Datasets & Benchmarks (CC BY 4.0).
-* **Grid Parameters**: MATPOWER case files `case24_ieee_rts.m`, `case39.m`, and `case118.m` (BSD-3-Clause), © Power Systems Engineering Research Center (PSERC).
+- Code in this repository is released under the [MIT License](LICENSE).
+- **PowerGraph Dataset**: Varbella et al., _PowerGraph: A power grid benchmark dataset for graph neural networks_, NeurIPS 2024 Datasets & Benchmarks (CC BY 4.0).
+- **Grid Parameters**: MATPOWER case files `case24_ieee_rts.m`, `case39.m`, and `case118.m` (BSD-3-Clause), © Power Systems Engineering Research Center (PSERC).
