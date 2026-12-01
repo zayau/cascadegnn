@@ -1,0 +1,12 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_core+context_phys_random_f0_s0: R2=0.897 R2(batch)=0.913 MAE=0.0031 severe recall=0.95 (150 ep, 283.1s)
+ieee24_core+context_phys_random_f1_s0: R2=0.927 R2(batch)=0.935 MAE=0.0028 severe recall=0.67 (150 ep, 283.1s)
+ieee24_core+context_phys_random_f2_s0: R2=0.685 R2(batch)=0.688 MAE=0.0080 severe recall=0.50 (62 ep, 130.1s)
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_core+context_phys_group_f0_s0: R2=0.626 R2(batch)=0.487 MAE=0.0131 severe recall=0.56 (36 ep, 67.9s)
+ieee24_core+context_phys_group_f1_s0: R2=0.682 R2(batch)=0.376 MAE=0.0134 severe recall=0.66 (34 ep, 59.6s)
+ieee24_core+context_phys_group_f2_s0: R2=0.419 R2(batch)=0.072 MAE=0.0103 severe recall=0.90 (50 ep, 78.1s)
+ieee24_core+context_phys_group_f3_s0: R2=0.242 R2(batch)=0.267 MAE=0.0125 severe recall=0.50 (150 ep, 201.9s)
+ieee24_core+context_phys_group_f4_s0: R2=0.335 R2(batch)=0.605 MAE=0.0060 severe recall=0.61 (135 ep, 165.5s)

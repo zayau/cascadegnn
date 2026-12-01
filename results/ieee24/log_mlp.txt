@@ -1,0 +1,20 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_mlp_base_group_f0_s0: R2=0.045 R2(batch)=0.060 MAE=0.0167 severe recall=0.00 (30 ep, 43.4s)
+ieee24_mlp_base_group_f1_s0: R2=0.082 R2(batch)=0.059 MAE=0.0166 severe recall=0.00 (28 ep, 35.1s)
+ieee24_mlp_base_group_f2_s0: R2=0.097 R2(batch)=0.197 MAE=0.0130 severe recall=0.00 (47 ep, 54.9s)
+ieee24_mlp_base_group_f3_s0: R2=-0.026 R2(batch)=-0.053 MAE=0.0169 severe recall=0.00 (118 ep, 137.9s)
+ieee24_mlp_base_group_f4_s0: R2=0.141 R2(batch)=0.243 MAE=0.0127 severe recall=0.00 (89 ep, 110.8s)
+ieee24_mlp_phys_group_f0_s0: R2=0.643 R2(batch)=0.605 MAE=0.0104 severe recall=0.58 (71 ep, 95.4s)
+ieee24_mlp_phys_group_f1_s0: R2=-0.184 R2(batch)=-1.640 MAE=0.0185 severe recall=0.66 (52 ep, 74.5s)
+ieee24_mlp_phys_group_f2_s0: R2=0.305 R2(batch)=-0.020 MAE=0.0088 severe recall=0.90 (150 ep, 181.2s)
+ieee24_mlp_phys_group_f3_s0: R2=0.775 R2(batch)=0.445 MAE=0.0111 severe recall=1.00 (150 ep, 172.5s)
+ieee24_mlp_phys_group_f4_s0: R2=0.440 R2(batch)=0.587 MAE=0.0068 severe recall=0.44 (88 ep, 96.4s)
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_mlp_base_random_f0_s0: R2=0.219 R2(batch)=0.231 MAE=0.0125 severe recall=0.14 (131 ep, 165.0s)
+ieee24_mlp_base_random_f1_s0: R2=0.471 R2(batch)=0.209 MAE=0.0107 severe recall=0.38 (134 ep, 167.9s)
+ieee24_mlp_base_random_f2_s0: R2=0.159 R2(batch)=0.210 MAE=0.0130 severe recall=0.00 (48 ep, 59.7s)
+ieee24_mlp_phys_random_f0_s0: R2=0.859 R2(batch)=0.859 MAE=0.0038 severe recall=0.95 (150 ep, 176.8s)
+ieee24_mlp_phys_random_f1_s0: R2=0.849 R2(batch)=0.732 MAE=0.0053 severe recall=0.67 (75 ep, 90.9s)
+ieee24_mlp_phys_random_f2_s0: R2=0.899 R2(batch)=0.869 MAE=0.0053 severe recall=0.75 (87 ep, 102.7s)

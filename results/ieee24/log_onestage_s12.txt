@@ -1,0 +1,12 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_cascade-onestage_phys_group_f0_s1: R2=0.694 R2(batch)=0.672 MAE=0.0101 severe recall=0.49 (70 ep, 256.0s)
+ieee24_cascade-onestage_phys_group_f0_s2: R2=0.664 R2(batch)=0.641 MAE=0.0096 severe recall=0.42 (44 ep, 145.6s)
+ieee24_cascade-onestage_phys_group_f1_s1: R2=0.617 R2(batch)=0.514 MAE=0.0102 severe recall=0.66 (65 ep, 198.7s)
+ieee24_cascade-onestage_phys_group_f1_s2: R2=0.516 R2(batch)=-0.207 MAE=0.0152 severe recall=0.66 (28 ep, 93.0s)
+ieee24_cascade-onestage_phys_group_f2_s1: R2=0.324 R2(batch)=0.219 MAE=0.0122 severe recall=0.86 (73 ep, 235.0s)
+ieee24_cascade-onestage_phys_group_f2_s2: R2=0.129 R2(batch)=0.290 MAE=0.0099 severe recall=0.40 (66 ep, 195.2s)
+ieee24_cascade-onestage_phys_group_f3_s1: R2=0.197 R2(batch)=0.141 MAE=0.0185 severe recall=0.17 (73 ep, 141.8s)
+ieee24_cascade-onestage_phys_group_f3_s2: R2=0.161 R2(batch)=0.108 MAE=0.0170 severe recall=0.13 (65 ep, 114.1s)
+ieee24_cascade-onestage_phys_group_f4_s1: R2=0.406 R2(batch)=0.631 MAE=0.0066 severe recall=0.28 (107 ep, 182.2s)
+ieee24_cascade-onestage_phys_group_f4_s2: R2=0.257 R2(batch)=0.394 MAE=0.0097 severe recall=0.56 (74 ep, 125.8s)

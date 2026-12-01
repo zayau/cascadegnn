@@ -1,0 +1,12 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_gine_phys_group_f0_s1: R2=0.553 R2(batch)=0.388 MAE=0.0138 severe recall=0.42 (29 ep, 63.9s)
+ieee24_gine_phys_group_f0_s2: R2=0.762 R2(batch)=0.730 MAE=0.0090 severe recall=0.51 (107 ep, 231.7s)
+ieee24_gine_phys_group_f1_s1: R2=0.588 R2(batch)=0.191 MAE=0.0138 severe recall=0.73 (39 ep, 72.7s)
+ieee24_gine_phys_group_f1_s2: R2=0.608 R2(batch)=0.148 MAE=0.0144 severe recall=0.68 (42 ep, 79.6s)
+ieee24_gine_phys_group_f2_s1: R2=0.607 R2(batch)=0.280 MAE=0.0080 severe recall=0.98 (86 ep, 156.7s)
+ieee24_gine_phys_group_f2_s2: R2=0.602 R2(batch)=0.229 MAE=0.0076 severe recall=0.95 (105 ep, 196.6s)
+ieee24_gine_phys_group_f3_s1: R2=0.326 R2(batch)=0.245 MAE=0.0173 severe recall=0.61 (65 ep, 139.1s)
+ieee24_gine_phys_group_f3_s2: R2=0.204 R2(batch)=-1.059 MAE=0.0209 severe recall=0.89 (109 ep, 199.9s)
+ieee24_gine_phys_group_f4_s1: R2=0.359 R2(batch)=0.536 MAE=0.0079 severe recall=0.22 (95 ep, 104.4s)
+ieee24_gine_phys_group_f4_s2: R2=0.288 R2(batch)=0.447 MAE=0.0094 severe recall=0.22 (48 ep, 48.5s)

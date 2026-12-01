@@ -1,0 +1,20 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_gine_base_group_f0_s0: R2=0.049 R2(batch)=0.083 MAE=0.0173 severe recall=0.00 (28 ep, 43.6s)
+ieee24_gine_base_group_f1_s0: R2=0.116 R2(batch)=0.183 MAE=0.0126 severe recall=0.07 (66 ep, 86.5s)
+ieee24_gine_base_group_f2_s0: R2=0.150 R2(batch)=-0.160 MAE=0.0144 severe recall=0.88 (35 ep, 40.5s)
+ieee24_gine_base_group_f3_s0: R2=-0.443 R2(batch)=-1.545 MAE=0.0178 severe recall=0.78 (118 ep, 157.3s)
+ieee24_gine_base_group_f4_s0: R2=0.115 R2(batch)=0.159 MAE=0.0151 severe recall=0.00 (39 ep, 54.9s)
+ieee24_gine_phys_group_f0_s0: R2=0.793 R2(batch)=0.751 MAE=0.0075 severe recall=0.56 (92 ep, 134.2s)
+ieee24_gine_phys_group_f1_s0: R2=0.499 R2(batch)=-0.274 MAE=0.0149 severe recall=0.66 (28 ep, 45.2s)
+ieee24_gine_phys_group_f2_s0: R2=0.758 R2(batch)=0.493 MAE=0.0081 severe recall=0.88 (77 ep, 108.0s)
+ieee24_gine_phys_group_f3_s0: R2=0.122 R2(batch)=-0.159 MAE=0.0183 severe recall=0.43 (150 ep, 188.4s)
+ieee24_gine_phys_group_f4_s0: R2=0.275 R2(batch)=0.383 MAE=0.0082 severe recall=0.11 (67 ep, 79.4s)
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_gine_base_random_f0_s0: R2=0.828 R2(batch)=0.819 MAE=0.0045 severe recall=0.95 (150 ep, 202.6s)
+ieee24_gine_base_random_f1_s0: R2=0.819 R2(batch)=0.834 MAE=0.0047 severe recall=0.76 (150 ep, 205.9s)
+ieee24_gine_base_random_f2_s0: R2=0.658 R2(batch)=0.700 MAE=0.0060 severe recall=0.55 (131 ep, 170.0s)
+ieee24_gine_phys_random_f0_s0: R2=0.883 R2(batch)=0.896 MAE=0.0033 severe recall=0.90 (150 ep, 191.1s)
+ieee24_gine_phys_random_f1_s0: R2=0.915 R2(batch)=0.800 MAE=0.0041 severe recall=0.76 (112 ep, 148.0s)
+ieee24_gine_phys_random_f2_s0: R2=0.951 R2(batch)=0.911 MAE=0.0040 severe recall=0.80 (119 ep, 142.9s)

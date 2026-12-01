@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cascadegnn"
+version = "0.1.0"
+description = "Physics-informed multi-task Graph Neural Networks for cascading-failure severity prediction in power grids"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "Batzaya Sainbayar"},
+]
+keywords = ["graph-neural-networks", "physics-informed-ml", "power-grids", "cascading-failures", "powergraph"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.2",
+    "torch-geometric>=2.5",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "pandas>=2.0",
+    "h5py>=3.8",
+    "matplotlib>=3.7",
+    "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter>=1.0"]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[project.scripts]
+cascadegnn-train = "cascadegnn.train:main"
+cascadegnn-summarise = "cascadegnn.summarise:main"
+
+[tool.setuptools.packages.find]
+include = ["cascadegnn*"]
+
+[tool.setuptools.package-data]
+cascadegnn = ["grids/*.m"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 115
+target-version = "py311"

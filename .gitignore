@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data & heavy binary artifacts
+data/
+*.pt
+*.pth
+*.npz
+*.npy
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+*.swp

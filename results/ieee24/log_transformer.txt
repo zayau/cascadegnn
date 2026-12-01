@@ -1,0 +1,20 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_transformer_base_group_f0_s0: R2=0.274 R2(batch)=0.326 MAE=0.0128 severe recall=0.20 (58 ep, 134.9s)
+ieee24_transformer_base_group_f1_s0: R2=-0.033 R2(batch)=-0.175 MAE=0.0153 severe recall=0.02 (39 ep, 76.6s)
+ieee24_transformer_base_group_f2_s0: R2=0.086 R2(batch)=0.180 MAE=0.0134 severe recall=0.00 (27 ep, 57.1s)
+ieee24_transformer_base_group_f3_s0: R2=-0.756 R2(batch)=-4.094 MAE=0.0213 severe recall=0.74 (95 ep, 226.3s)
+ieee24_transformer_base_group_f4_s0: R2=0.330 R2(batch)=0.527 MAE=0.0074 severe recall=0.17 (81 ep, 192.8s)
+ieee24_transformer_phys_group_f0_s0: R2=0.530 R2(batch)=0.556 MAE=0.0092 severe recall=0.71 (64 ep, 132.2s)
+ieee24_transformer_phys_group_f1_s0: R2=0.470 R2(batch)=0.359 MAE=0.0110 severe recall=0.59 (69 ep, 137.5s)
+ieee24_transformer_phys_group_f2_s0: R2=0.622 R2(batch)=0.526 MAE=0.0080 severe recall=0.67 (101 ep, 199.6s)
+ieee24_transformer_phys_group_f3_s0: R2=0.064 R2(batch)=0.068 MAE=0.0132 severe recall=0.11 (135 ep, 278.0s)
+ieee24_transformer_phys_group_f4_s0: R2=0.316 R2(batch)=0.482 MAE=0.0104 severe recall=0.22 (60 ep, 112.1s)
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_transformer_base_random_f0_s0: R2=0.900 R2(batch)=0.918 MAE=0.0023 severe recall=0.95 (150 ep, 324.7s)
+ieee24_transformer_base_random_f1_s0: R2=0.952 R2(batch)=0.926 MAE=0.0030 severe recall=0.76 (118 ep, 228.7s)
+ieee24_transformer_base_random_f2_s0: R2=0.960 R2(batch)=0.948 MAE=0.0027 severe recall=0.80 (150 ep, 277.6s)
+ieee24_transformer_phys_random_f0_s0: R2=0.896 R2(batch)=0.914 MAE=0.0024 severe recall=0.95 (150 ep, 278.2s)
+ieee24_transformer_phys_random_f1_s0: R2=0.929 R2(batch)=0.941 MAE=0.0023 severe recall=0.76 (150 ep, 275.7s)
+ieee24_transformer_phys_random_f2_s0: R2=0.939 R2(batch)=0.927 MAE=0.0039 severe recall=0.85 (98 ep, 180.3s)

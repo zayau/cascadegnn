@@ -1,0 +1,5 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee39_transformer_base_random_f0_s0: R2=0.946 R2(batch)=0.935 MAE=0.0008 severe recall=1.00 (150 ep, 712.9s)
+ieee39_transformer_base_random_f1_s0: R2=0.874 R2(batch)=0.878 MAE=0.0013 severe recall=1.00 (69 ep, 309.3s)
+ieee39_transformer_base_random_f2_s0: R2=0.950 R2(batch)=0.927 MAE=0.0009 severe recall=1.00 (150 ep, 443.3s)

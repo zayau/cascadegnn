@@ -1,0 +1,3 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_gine_base_random_f0_s0_rawtarget: R2=0.872 R2(batch)=0.878 MAE=0.0033 severe recall=0.90 (150 ep, 233.7s)

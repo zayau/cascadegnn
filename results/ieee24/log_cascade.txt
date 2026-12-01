@@ -1,0 +1,12 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_cascade_phys_group_f0_s0: R2=0.623 R2(batch)=0.306 MAE=0.0054 severe recall=0.71 (104 ep, 255.3s)
+ieee24_cascade_phys_group_f1_s0: R2=0.566 R2(batch)=0.304 MAE=0.0092 severe recall=0.68 (66 ep, 161.9s)
+ieee24_cascade_phys_group_f2_s0: R2=-0.222 R2(batch)=-0.268 MAE=0.0065 severe recall=0.38 (117 ep, 239.1s)
+ieee24_cascade_phys_group_f3_s0: R2=-0.543 R2(batch)=-1.217 MAE=0.0199 severe recall=0.13 (49 ep, 90.3s)
+ieee24_cascade_phys_group_f4_s0: R2=0.471 R2(batch)=0.540 MAE=0.0064 severe recall=0.61 (87 ep, 141.1s)
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_cascade_phys_random_f0_s0: R2=0.889 R2(batch)=0.916 MAE=0.0015 severe recall=0.95 (150 ep, 267.3s)
+ieee24_cascade_phys_random_f1_s0: R2=0.950 R2(batch)=0.851 MAE=0.0014 severe recall=0.76 (150 ep, 267.7s)
+ieee24_cascade_phys_random_f2_s0: R2=0.740 R2(batch)=0.781 MAE=0.0031 severe recall=0.65 (72 ep, 130.6s)

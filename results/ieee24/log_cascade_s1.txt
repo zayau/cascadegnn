@@ -1,0 +1,7 @@
+/Users/zaya/Documents/macquarie/comp8221/assignment_2/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ieee24_cascade_phys_group_f0_s1: R2=0.426 R2(batch)=0.396 MAE=0.0123 severe recall=0.42 (38 ep, 150.7s)
+ieee24_cascade_phys_group_f1_s1: R2=0.775 R2(batch)=0.614 MAE=0.0049 severe recall=0.63 (125 ep, 382.5s)
+ieee24_cascade_phys_group_f2_s1: R2=-0.208 R2(batch)=-0.291 MAE=0.0069 severe recall=0.43 (73 ep, 226.6s)
+ieee24_cascade_phys_group_f3_s1: R2=-0.440 R2(batch)=-1.029 MAE=0.0211 severe recall=0.13 (40 ep, 144.1s)
+ieee24_cascade_phys_group_f4_s1: R2=0.368 R2(batch)=0.648 MAE=0.0046 severe recall=0.17 (108 ep, 291.4s)
