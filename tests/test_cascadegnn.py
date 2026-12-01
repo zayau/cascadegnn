@@ -84,7 +84,7 @@ def test_baselines_and_cascade_variants_forward_and_loss():
         pred = model(batch)
         assert pred.shape == (batch.num_graphs,)
 
-    for name, kwargs in CASCADE_VARIANTS.items():
+    for kwargs in CASCADE_VARIANTS.values():
         model = CascadeGNN(node_cols, edge_cols, hidden=16, layers=2, **kwargs)
         out = model(batch)
         assert out["pred"].shape == (batch.num_graphs,)
