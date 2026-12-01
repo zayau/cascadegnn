@@ -22,8 +22,8 @@ Shape conventions used throughout:
 from __future__ import annotations
 
 import torch
-import torch.nn as nn
 import torch.nn.functional as F
+from torch import nn
 from torch_geometric.nn import MessagePassing, global_add_pool, global_max_pool, global_mean_pool
 
 from .data import EDGE_COLS, GLOBAL_COLS

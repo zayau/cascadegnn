@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import os
 from collections import Counter
+from itertools import pairwise
 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
@@ -141,7 +142,7 @@ def draw_architecture():
                                          color=INK2, linewidth=1.1))
         else:  # polyline: draw the segments, arrowhead on the last one
             pts = [(x0, y0)] + path + [(x1, y1)]
-            for (a, b), (c, d) in zip(pts[:-2], pts[1:-1]):
+            for (a, b), (c, d) in pairwise(pts[:-1]):
                 ax.plot([a, c], [b, d], color=INK2, lw=1.1)
             ax.add_patch(FancyArrowPatch(pts[-2], pts[-1], arrowstyle="-|>", mutation_scale=12, color=INK2, linewidth=1.1))
         if label:
